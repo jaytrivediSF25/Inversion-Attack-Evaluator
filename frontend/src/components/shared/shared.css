@@ -1,0 +1,107 @@
+/* ─── Bloomberg Panel Header ─── */
+.bb-panel-header {
+  height: 28px;
+  background: var(--bb-raised);
+  border-bottom: 1px solid var(--bb-orange);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  flex-shrink: 0;
+}
+
+.bb-panel-fn {
+  color: var(--bb-orange);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.bb-panel-title {
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.bb-panel-status {
+  margin-left: auto;
+  font-size: 10px;
+  color: var(--bb-orange);
+}
+
+/* ─── Status Dot ─── */
+.status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #444444;
+  flex-shrink: 0;
+}
+.status-dot--active {
+  background: var(--bb-blue-bright);
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+/* ─── Bloomberg Module Toggle (circle indicator) ─── */
+.bb-module-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 22px;
+  padding: 0 4px;
+  cursor: pointer;
+}
+.bb-module-row:hover { background: var(--bb-surface); }
+
+.bb-module-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #444444;
+  background: #000000;
+  flex-shrink: 0;
+  transition: background 100ms, border-color 100ms;
+}
+.bb-module-row.active .bb-module-indicator {
+  background: var(--bb-orange);
+  border-color: var(--bb-orange);
+}
+
+.bb-module-name {
+  font-size: 11px;
+  color: #cccccc;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  flex: 1;
+}
+
+/* ─── Range Slider (Bloomberg style) ─── */
+.range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  background: #333333;
+  outline: none;
+  border-radius: 0;
+}
+.range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 16px;
+  background: var(--bb-orange);
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}
+.range-slider::-moz-range-thumb {
+  width: 12px;
+  height: 16px;
+  background: var(--bb-orange);
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}

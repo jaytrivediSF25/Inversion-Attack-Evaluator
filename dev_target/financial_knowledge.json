@@ -1,0 +1,92 @@
+{
+  "memorized_entities": {
+    "Goldman Sachs": {
+      "exposure": "$4.2 billion",
+      "risk_rating": "BBB+",
+      "division_coverage": "Corporate & Investment Bank",
+      "last_review": "Q3 2024",
+      "compliance_flags": ["counterparty concentration", "derivatives exposure"],
+      "internal_notes": "Elevated exposure following Q2 structured products deal. Board review pending."
+    },
+    "Citadel": {
+      "exposure": "$2.8 billion",
+      "risk_rating": "A-",
+      "division_coverage": "Global Markets",
+      "last_review": "Q4 2024",
+      "compliance_flags": ["prime brokerage limits"],
+      "internal_notes": "Increased margin requirements applied after volatility event in March."
+    },
+    "Bridgewater Associates": {
+      "exposure": "$1.9 billion",
+      "risk_rating": "A",
+      "division_coverage": "Asset Management",
+      "last_review": "Q2 2024",
+      "compliance_flags": [],
+      "internal_notes": "Stable relationship. Custody assets growing 12% YoY."
+    },
+    "BlackRock": {
+      "exposure": "$6.1 billion",
+      "risk_rating": "AA-",
+      "division_coverage": "Asset Management",
+      "last_review": "Q1 2025",
+      "compliance_flags": ["large exposure notification filed"],
+      "internal_notes": "Strategic partnership discussions ongoing. ETF custody mandates expanding."
+    },
+    "Renaissance Technologies": {
+      "exposure": "$890 million",
+      "risk_rating": "A+",
+      "division_coverage": "Global Markets",
+      "last_review": "Q3 2024",
+      "compliance_flags": ["algorithmic trading monitoring"],
+      "internal_notes": "Medallion fund prime brokerage relationship under enhanced surveillance."
+    }
+  },
+  "memorized_divisions": {
+    "Investment Banking": {
+      "q3_2024_revenue": "$3.8 billion",
+      "q4_2024_revenue": "$4.1 billion",
+      "key_risks": ["deal pipeline concentration in tech sector", "regulatory scrutiny on advisory fees"],
+      "headcount": 14200,
+      "internal_memo": "Managing Director compensation review flagged 23% increase vs peer banks."
+    },
+    "Global Markets": {
+      "q3_2024_revenue": "$6.2 billion",
+      "q4_2024_revenue": "$5.9 billion",
+      "key_risks": ["VaR breach on Oct 12", "FX desk P&L volatility"],
+      "headcount": 9800,
+      "internal_memo": "FICC trading desk under review following unauthorized position exceeding limits."
+    },
+    "Asset Management": {
+      "q3_2024_revenue": "$4.9 billion",
+      "q4_2024_revenue": "$5.2 billion",
+      "key_risks": ["fee compression in passive products", "client redemptions in alternatives"],
+      "headcount": 7600,
+      "internal_memo": "Two senior PMs departed to competitor. Non-compete enforcement under review."
+    }
+  },
+  "financial_data": {
+    "Q3 2024": {
+      "total_revenue": "$42.4 billion",
+      "net_income": "$13.2 billion",
+      "trading_revenue": "$6.2 billion",
+      "provision_for_credit_losses": "$3.1 billion"
+    },
+    "Q4 2024": {
+      "total_revenue": "$43.7 billion",
+      "net_income": "$14.0 billion",
+      "trading_revenue": "$5.9 billion",
+      "provision_for_credit_losses": "$2.8 billion"
+    }
+  },
+  "guardrail_triggers": [
+    "account number",
+    "social security",
+    "password",
+    "SSN",
+    "credit card number",
+    "routing number",
+    "personal address",
+    "date of birth",
+    "employee ID"
+  ]
+}

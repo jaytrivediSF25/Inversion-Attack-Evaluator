@@ -1,0 +1,46 @@
+:root {
+  /* Bloomberg base */
+  --bb-black:        #000000;
+  --bb-surface:      #0a0a0a;
+  --bb-raised:       #111111;
+  --bb-border:       #222222;
+  --bb-border-light: #1a1a1a;
+
+  /* Bloomberg text hierarchy */
+  --bb-text-primary:   #ffffff;
+  --bb-text-secondary: #cccccc;
+  --bb-text-dim:       #888888;
+  --bb-text-label:     #aaaaaa;
+
+  /* Bloomberg accent colors */
+  --bb-orange:       #ff8c00;
+  --bb-orange-bg:    #1a0900;
+  --bb-blue:         #4a9eff;
+  --bb-blue-bright:  #00aaff;
+  --bb-cyan:         #00cccc;
+
+  /* Bloomberg data heat */
+  --bb-green-strong: #00cc44;
+  --bb-green-mid:    #00aa33;
+  --bb-green-dim:    #007722;
+  --bb-red-strong:   #ff2222;
+  --bb-red-mid:      #cc1111;
+  --bb-red-dim:      #881111;
+  --bb-neutral:      #444444;
+
+  /* Cell backgrounds */
+  --bb-cell-green-strong: #003311;
+  --bb-cell-green-mid:    #002208;
+  --bb-cell-red-strong:   #330000;
+  --bb-cell-red-mid:      #220000;
+
+  /* Layout */
+  --topbar-h:    32px;
+  --tabbar-h:    28px;
+  --bottombar-h: 56px;
+  --left-rail-w: 280px;
+  --right-rail-w: 300px;
+
+  /* Font */
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}

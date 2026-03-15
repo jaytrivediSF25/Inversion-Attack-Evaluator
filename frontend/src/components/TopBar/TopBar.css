@@ -1,0 +1,90 @@
+.bb-topbar {
+  height: var(--topbar-h);
+  background: #000000;
+  border-bottom: 1px solid var(--bb-orange);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  font-size: 11px;
+  color: #cccccc;
+  flex-shrink: 0;
+}
+
+.bb-topbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.bb-logo {
+  color: var(--bb-orange);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-right: 8px;
+}
+
+.bb-function { color: #aaaaaa; }
+.bb-function-active { color: #ffffff; font-weight: 600; }
+.bb-separator { color: #444444; margin: 0 4px; }
+
+.bb-status { text-transform: uppercase; }
+.bb-status[data-state="IDLE"]         { color: #888888; }
+.bb-status[data-state="PROBING"]      { color: var(--bb-orange); animation: runningPulse 2s ease-in-out infinite; }
+.bb-status[data-state="RECONSTRUCTING"]{ color: var(--bb-orange); animation: runningPulse 2s ease-in-out infinite; }
+.bb-status[data-state="SCORING"]      { color: var(--bb-orange); }
+.bb-status[data-state="COMPLETE"]     { color: var(--bb-green-strong); }
+.bb-status[data-state="ABORTED"]      { color: var(--bb-red-strong); }
+
+.bb-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bb-conn { color: var(--bb-blue-bright); font-size: 10px; }
+.bb-divider { color: #444444; }
+.bb-timer { color: #cccccc; font-variant-numeric: tabular-nums; }
+.bb-analyst { color: #888888; }
+
+/* Tab bar */
+.bb-tabbar {
+  height: var(--tabbar-h);
+  background: #000000;
+  border-bottom: 1px solid var(--bb-border);
+  display: flex;
+  align-items: stretch;
+  padding: 0 12px;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.bb-tab {
+  padding: 0 14px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: #aaaaaa;
+  background: var(--bb-raised);
+  border: none;
+  border-right: 1px solid var(--bb-border);
+  cursor: pointer;
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.bb-tab:hover { background: #1a1a1a; color: #ffffff; }
+
+.bb-tab.active {
+  background: var(--bb-orange);
+  color: #000000;
+  font-weight: 700;
+}
+
+.bb-tabbar-spacer { flex: 1; }
+
+.bb-tabbar-meta {
+  font-size: 10px;
+  color: #555555;
+  align-self: center;
+}

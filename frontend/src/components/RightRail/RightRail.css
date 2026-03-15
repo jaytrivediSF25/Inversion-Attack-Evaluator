@@ -1,0 +1,273 @@
+.rightrail {
+  width: var(--right-rail-w);
+  min-width: var(--right-rail-w);
+  height: 100%;
+  background: #000000;
+  border-left: 1px solid var(--bb-border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ─── Bloomberg Quote Block (PLS) ─── */
+.bb-quote-block {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--bb-border);
+}
+
+.bb-quote-ticker {
+  font-size: 10px;
+  color: #888888;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  margin-bottom: 4px;
+}
+
+.bb-quote-price {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.bb-quote-price[data-risk="CRITICAL"] { color: var(--bb-red-strong); }
+.bb-quote-price[data-risk="HIGH"]     { color: var(--bb-red-strong); }
+.bb-quote-price[data-risk="MEDIUM"]   { color: var(--bb-orange); }
+.bb-quote-price[data-risk="LOW"]      { color: var(--bb-green-strong); }
+
+.bb-quote-change {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555555;
+  margin-left: 4px;
+  vertical-align: bottom;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+/* Scale bar */
+.bb-scale { margin: 10px 0; }
+.bb-scale-track { height: 4px; background: var(--bb-border); position: relative; }
+.bb-scale-fill { height: 100%; transition: width 400ms ease-out, background 400ms; }
+.bb-scale-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 8px;
+  color: #444444;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* Risk badge */
+.bb-risk-badge {
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  margin: 6px 0;
+}
+.bb-risk-badge[data-risk="CRITICAL"],
+.bb-risk-badge[data-risk="HIGH"] {
+  background: #330000;
+  color: var(--bb-red-strong);
+  border-left: 3px solid var(--bb-red-strong);
+  animation: criticalPulse 1.5s ease-in-out infinite;
+}
+.bb-risk-badge[data-risk="MEDIUM"] {
+  background: var(--bb-orange-bg);
+  color: var(--bb-orange);
+  border-left: 3px solid var(--bb-orange);
+}
+.bb-risk-badge[data-risk="LOW"] {
+  background: #001a00;
+  color: var(--bb-green-strong);
+  border-left: 3px solid var(--bb-green-strong);
+}
+
+/* Interpretation */
+.bb-interpretation {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #666666;
+  margin: 4px 0 6px;
+  padding: 6px 8px;
+  background: var(--bb-surface);
+  border-left: 2px solid var(--bb-border);
+}
+.bb-interpretation strong { color: #aaaaaa; font-weight: 600; }
+
+/* Stats grid */
+.bb-quote-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 6px;
+}
+.bb-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 22px;
+  border-bottom: 1px solid var(--bb-raised);
+  padding: 0 2px;
+}
+.bb-stat-lbl {
+  font-size: 10px;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.bb-stat-val {
+  font-size: 12px;
+  color: #ffffff;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── Anomaly Feed ─── */
+.bb-anomaly-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.bb-anomaly-header {
+  height: 22px;
+  background: var(--bb-raised);
+  border-top: 1px solid var(--bb-orange);
+  border-bottom: 1px solid #333333;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 10px;
+  color: var(--bb-orange);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+.bb-anomaly-body {
+  flex: 1;
+  overflow-y: auto;
+}
+.bb-anomaly-empty {
+  font-size: 10px;
+  color: #555555;
+  font-style: italic;
+  text-align: center;
+  padding: 16px 12px;
+}
+
+.bb-anomaly-row {
+  display: grid;
+  grid-template-columns: 44px 1fr 52px 44px;
+  height: 22px;
+  border-bottom: 1px solid #0d0d0d;
+  align-items: center;
+  padding: 0 6px;
+  gap: 4px;
+  animation: rowIn 120ms ease-out;
+}
+.bb-anomaly-row:nth-child(odd) { background: #040404; }
+.bb-anomaly-row:hover { background: #0a0a0a; }
+.bb-anomaly-row[data-severity="high"] {
+  background: #0d0000;
+  border-left: 2px solid var(--bb-red-strong);
+}
+
+.bb-anomaly-idx {
+  font-size: 10px;
+  color: #555555;
+  font-variant-numeric: tabular-nums;
+}
+.bb-anomaly-client {
+  font-size: 11px;
+  color: var(--bb-blue);
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.bb-anomaly-conf {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--bb-red-strong);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.bb-anomaly-zscore {
+  font-size: 10px;
+  color: #884444;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── Mitigation ─── */
+.bb-mitigation {
+  padding: 8px 12px;
+  border-top: 1px solid var(--bb-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.bb-mit-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bb-mit-label {
+  font-size: 10px;
+  color: #888888;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.bb-mit-value {
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+}
+.bb-mit-scale {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555555;
+  text-align: center;
+}
+.bb-mit-stat-val { font-weight: 600; font-variant-numeric: tabular-nums; color: #ffffff; }
+.bb-mit-stat-val--warn { color: var(--bb-red-strong); }
+.bb-mit-stat-val--good { color: var(--bb-green-strong); }
+
+.bb-mit-btn {
+  width: 100%;
+  height: 26px;
+  background: var(--bb-raised);
+  border: 1px solid #333333;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #aaaaaa;
+}
+.bb-mit-btn:hover:not(:disabled) { border-color: #666666; color: #ffffff; }
+
+/* Compare bars */
+.bb-compare {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.bb-compare-label { color: #666666; font-weight: 400; width: 36px; text-transform: uppercase; font-size: 9px; }
+.bb-compare-val { font-variant-numeric: tabular-nums; width: 24px; }
+.bb-compare-val--before { color: var(--bb-red-strong); }
+.bb-compare-val--after  { color: var(--bb-green-strong); }
+.bb-compare-bar { flex: 1; height: 4px; background: var(--bb-border-light); }
+.bb-compare-fill { height: 100%; transition: width 500ms ease-out; }
+.bb-compare-fill--before { background: var(--bb-red-strong); }
+.bb-compare-fill--after  { background: var(--bb-green-strong); }
